@@ -21,3 +21,19 @@ if (r && i.length) {
 		r !== void 0 && (t.preventDefault(), a(i[(r + i.length) % i.length], !0));
 	});
 }
+var o = document.querySelector(`[data-copy-status]`), s = o?.dataset.copied ?? ``, c = o?.dataset.copiedLine ?? ``;
+if (navigator.clipboard) for (let e of document.querySelectorAll(`[data-copy]`)) {
+	let t = e.parentElement?.querySelector(`code`), n = e.querySelector(`[data-copy-label]`);
+	if (!t || !n) continue;
+	let r = n.textContent ?? ``;
+	e.hidden = !1, e.addEventListener(`click`, async () => {
+		try {
+			await navigator.clipboard.writeText(t.textContent ?? ``);
+		} catch {
+			return;
+		}
+		n.textContent = s, o && (o.textContent = c), window.setTimeout(() => {
+			n.textContent = r, o && (o.textContent = ``);
+		}, 2e3);
+	});
+}
