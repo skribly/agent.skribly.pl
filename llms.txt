@@ -7,9 +7,9 @@ Run Claude Code, Codex, Cursor Agent, Gemini CLI and nine more side by side, wit
 ## Pages
 
 - [Overview](https://agent.skribly.pl/): An IDE built around AI coding agents, not around files. Polish: https://agent.skribly.pl/pl/
-- [Features](https://agent.skribly.pl/features/): Every feature of Skribly Agent with a screenshot: agents side by side, terminals, code review, pipelines, plan and tasks, audits, usage, skills, MCP, privacy, themes and the tour. Polish: https://agent.skribly.pl/pl/features/
+- [Features](https://agent.skribly.pl/features/): Every feature of Skribly Agent with a screenshot: agents side by side, code review, pipelines, tasks, audits, skills, MCP, themes and more. Explore them all. Polish: https://agent.skribly.pl/pl/features/
 - [Download Skribly Agent](https://agent.skribly.pl/download/): One file for each system. The first public release is in preparation, so the buttons are off for now. The installers will appear here when the first public release of Skribly Agent is out, each with its version, size and SHA-256. Polish: https://agent.skribly.pl/pl/download/
-- [Changelog](https://agent.skribly.pl/changelog/): What changed in each release of Skribly Agent, in plain words, newest first. Polish: https://agent.skribly.pl/pl/changelog/
+- [Changelog](https://agent.skribly.pl/changelog/): What changed in each release of Skribly Agent, in plain words and newest first, from new features to fixes and updates. See what is new in the app. Polish: https://agent.skribly.pl/pl/changelog/
 
 ## Features
 

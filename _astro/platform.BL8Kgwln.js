@@ -8,6 +8,7 @@
 		return "";
 	};
 	var data = nav.userAgentData;
+	if (data && data.mobile === true) return;
 	var os = pick(String(data && data.platform || ""));
 	if (!os) os = pick(String(nav.userAgent || "") + " " + String(nav.platform || ""));
 	if (os === "mac" && Number(nav.maxTouchPoints || 0) > 1) os = "none";
