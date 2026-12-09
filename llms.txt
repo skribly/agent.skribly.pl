@@ -2,7 +2,7 @@
 
 > Skribly Agent is a desktop IDE built around AI coding agents, not around files: agents side by side, tasks as files, git, pipelines, skills and audits in one window, running on your machine.
 
-Run Claude Code, Codex, Cursor Agent, Gemini CLI and nine more side by side, with tracker tasks, git, pipelines, skills, audits and a preview browser in one window. It runs on your computer, on macOS, Windows and Linux.
+An IDE built around AI coding agents, not around files. Run Claude Code, Codex, Cursor Agent, Gemini CLI and nine more in one window, with tracker tasks, git, pipelines, skills, audits and a preview browser beside them, on your own computer.
 
 ## Pages
 
